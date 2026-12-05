@@ -1,0 +1,10 @@
+{
+  "id": "visual-studio-community",
+  "name": "Visual Studio Community",
+  "description": {
+    "ru": "Среда разработки Microsoft Visual Studio Community",
+    "en": "Microsoft Visual Studio Community IDE"
+  },
+  "category": "system_utilities",
+  "winget_id": "Microsoft.VisualStudio.Community"
+}
