@@ -1,10 +1,488 @@
 {
-  "id": "visual-studio-community",
-  "name": "Visual Studio Community",
-  "description": {
-    "ru": "Среда разработки Microsoft Visual Studio Community",
-    "en": "Microsoft Visual Studio Community IDE"
-  },
-  "category": "system_utilities",
-  "winget_id": "Microsoft.VisualStudio.Community"
+  "version": 15,
+  "categories": [
+    {
+      "id": "browsers_media",
+      "name": {
+        "ru": "Браузеры и мультимедиа",
+        "en": "Browsers & Multimedia"
+      }
+    },
+    {
+      "id": "security",
+      "name": {
+        "ru": "Безопасность",
+        "en": "Security"
+      }
+    },
+    {
+      "id": "games",
+      "name": {
+        "ru": "Игры",
+        "en": "Games"
+      }
+    },
+    {
+      "id": "file_sharing",
+      "name": {
+        "ru": "ИНСТРУМЕНТЫ",
+        "en": "TOOLS"
+      }
+    },
+    {
+      "id": "peripherals",
+      "name": {
+        "ru": "Оборудование",
+        "en": "Hardware"
+      }
+    },
+    {
+      "id": "runtimes_drivers",
+      "name": {
+        "ru": "Среды и драйверы",
+        "en": "Runtimes & Drivers"
+      }
+    },
+    {
+      "id": "system_utilities",
+      "name": {
+        "ru": "Системные утилиты",
+        "en": "System Utilities"
+      }
+    },
+    {
+      "id": "windows",
+      "name": {
+        "ru": "Windows",
+        "en": "Windows"
+      }
+    }
+  ],
+  "apps": [
+    {
+      "id": "powertoys",
+      "name": "Microsoft PowerToys",
+      "description": {
+        "ru": "Набор системных утилит Microsoft",
+        "en": "Windows utilities from Microsoft"
+      },
+      "category": "system_utilities",
+      "winget_id": "Microsoft.PowerToys"
+    },
+    {
+      "id": "vscode",
+      "name": "Visual Studio Code",
+      "description": {
+        "ru": "Редактор кода",
+        "en": "Code editor"
+      },
+      "category": "system_utilities",
+      "winget_id": "Microsoft.VisualStudioCode"
+    },
+    {
+      "id": "mullvad-vpn",
+      "name": "Mullvad VPN",
+      "description": {
+        "ru": "VPN-клиент Mullvad",
+        "en": "Mullvad VPN client"
+      },
+      "category": "security",
+      "winget_id": "MullvadVPN.MullvadVPN"
+    },
+    {
+      "id": "firefox",
+      "name": "Mozilla Firefox",
+      "description": {
+        "ru": "Веб-браузер Mozilla",
+        "en": "Mozilla web browser"
+      },
+      "category": "browsers_media",
+      "winget_id": "Mozilla.Firefox"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram Desktop",
+      "description": {
+        "ru": "Мессенджер Telegram для Windows",
+        "en": "Telegram messenger for Windows"
+      },
+      "category": "browsers_media",
+      "winget_id": "Telegram.TelegramDesktop"
+    },
+    {
+      "id": "filee",
+      "name": "Filee",
+      "description": {
+        "ru": "Файловый менеджер Filee",
+        "en": "Filee file manager"
+      },
+      "category": "file_sharing",
+      "winget_id": "KnifeLemon.Filee"
+    },
+    {
+      "id": "localsend",
+      "name": "LocalSend",
+      "description": {
+        "ru": "Передача файлов между устройствами в локальной сети",
+        "en": "Share files across devices on your local network"
+      },
+      "category": "file_sharing",
+      "winget_id": "LocalSend.LocalSend"
+    },
+    {
+      "id": "steam",
+      "name": "Steam",
+      "description": {
+        "ru": "Магазин и библиотека игр",
+        "en": "Game store and library"
+      },
+      "category": "games",
+      "winget_id": "Valve.Steam"
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "description": {
+        "ru": "Голосовой и текстовый чат",
+        "en": "Voice and text chat"
+      },
+      "category": "browsers_media",
+      "winget_id": "Discord.Discord"
+    },
+    {
+      "id": "vlc",
+      "name": "VLC media player",
+      "description": {
+        "ru": "Медиапроигрыватель VLC",
+        "en": "VLC media player"
+      },
+      "category": "browsers_media",
+      "winget_id": "VideoLAN.VLC"
+    },
+    {
+      "id": "winrar",
+      "name": "WinRAR",
+      "description": {
+        "ru": "Архиватор",
+        "en": "File archiver"
+      },
+      "category": "system_utilities",
+      "winget_id": "RARLab.WinRAR"
+    },
+    {
+      "id": "notepadpp",
+      "name": "Notepad++",
+      "description": {
+        "ru": "Текстовый редактор и редактор кода",
+        "en": "Text and code editor"
+      },
+      "category": "system_utilities",
+      "winget_id": "Notepad++.Notepad++"
+    },
+    {
+      "id": "7zip",
+      "name": "7-Zip",
+      "description": {
+        "ru": "Архиватор",
+        "en": "File archiver"
+      },
+      "category": "system_utilities",
+      "winget_id": "7zip.7zip"
+    },
+    {
+      "id": "everything",
+      "name": "Everything",
+      "description": {
+        "ru": "Быстрый поиск файлов",
+        "en": "Fast file search"
+      },
+      "category": "system_utilities",
+      "winget_id": "voidtools.Everything"
+    },
+    {
+      "id": "rufus",
+      "name": "Rufus",
+      "description": {
+        "ru": "Создание загрузочных USB-накопителей",
+        "en": "Create bootable USB drives"
+      },
+      "category": "system_utilities",
+      "winget_id": "Rufus.Rufus"
+    },
+    {
+      "id": "transmission",
+      "name": "Transmission",
+      "description": {
+        "ru": "BitTorrent-клиент",
+        "en": "BitTorrent client"
+      },
+      "category": "file_sharing",
+      "winget_id": "Transmission.Transmission"
+    },
+    {
+      "id": "revo",
+      "name": "Revo Uninstaller",
+      "description": {
+        "ru": "Удаление программ",
+        "en": "Software uninstaller"
+      },
+      "category": "system_utilities",
+      "winget_id": "RevoUninstaller.RevoUninstaller"
+    },
+    {
+      "id": "windhawk",
+      "name": "Windhawk",
+      "description": {
+        "ru": "Настройка Windows с помощью модификаций",
+        "en": "Customize Windows with mods"
+      },
+      "category": "system_utilities",
+      "winget_id": "RamenSoftware.Windhawk"
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "description": {
+        "ru": "Музыка и подкасты",
+        "en": "Music and podcasts"
+      },
+      "category": "browsers_media",
+      "winget_id": "Spotify.Spotify"
+    },
+    {
+      "id": "epic-games",
+      "name": "Epic Games Launcher",
+      "description": {
+        "ru": "Магазин и библиотека игр Epic Games",
+        "en": "Epic Games store and library"
+      },
+      "category": "games",
+      "winget_id": "EpicGames.EpicGamesLauncher"
+    },
+    {
+      "id": "logitech-ghub",
+      "name": "Logitech G HUB",
+      "description": {
+        "ru": "Настройка игровых устройств Logitech",
+        "en": "Configure Logitech gaming devices"
+      },
+      "category": "peripherals",
+      "winget_id": "Logitech.GHUB"
+    },
+    {
+      "id": "malwarebytes",
+      "name": "Malwarebytes",
+      "description": {
+        "ru": "Антивирусная защита Malwarebytes",
+        "en": "Malwarebytes security software"
+      },
+      "category": "security",
+      "winget_id": "Malwarebytes.Malwarebytes"
+    },
+    {
+      "id": "yandex-music",
+      "name": "Яндекс Музыка",
+      "description": {
+        "ru": "Музыка и подкасты от Яндекса",
+        "en": "Yandex music and podcasts"
+      },
+      "category": "browsers_media",
+      "winget_id": "Yandex.Music"
+    },
+    {
+      "id": "steelseries-gg",
+      "name": "SteelSeries GG",
+      "description": {
+        "ru": "Настройка устройств SteelSeries",
+        "en": "Configure SteelSeries devices"
+      },
+      "category": "peripherals",
+      "winget_id": "SteelSeries.GG"
+    },
+    {
+      "id": "openrgb",
+      "name": "OpenRGB",
+      "description": {
+        "ru": "Управление подсветкой RGB-устройств",
+        "en": "Control RGB device lighting"
+      },
+      "category": "peripherals",
+      "winget_id": "OpenRGB.OpenRGB"
+    },
+    {
+      "id": "cpu-z",
+      "name": "CPU-Z",
+      "description": {
+        "ru": "Информация о процессоре и комплектующих",
+        "en": "CPU and hardware information"
+      },
+      "category": "system_utilities",
+      "winget_id": "CPUID.CPU-Z"
+    },
+    {
+      "id": "sharex",
+      "name": "ShareX",
+      "description": {
+        "ru": "Создание снимков экрана и запись",
+        "en": "Screenshot and screen recording tool"
+      },
+      "category": "system_utilities",
+      "winget_id": "ShareX.ShareX"
+    },
+    {
+      "id": "obs",
+      "name": "OBS Studio",
+      "description": {
+        "ru": "Запись видео и прямые трансляции",
+        "en": "Video recording and live streaming"
+      },
+      "category": "browsers_media",
+      "winget_id": "OBSProject.OBSStudio"
+    },
+    {
+      "id": "occt",
+      "name": "OCCT Personal",
+      "description": {
+        "ru": "Диагностика и стресс-тестирование компьютера",
+        "en": "PC diagnostics and stress testing"
+      },
+      "category": "runtimes_drivers",
+      "winget_id": "OCBase.OCCT.Personal"
+    },
+    {
+      "id": "roblox",
+      "name": "Roblox",
+      "description": {
+        "ru": "Игровая платформа Roblox",
+        "en": "Roblox gaming platform"
+      },
+      "category": "games",
+      "winget_id": "Roblox.Roblox"
+    },
+    {
+      "id": "directx-runtime",
+      "name": "DirectX Runtime",
+      "description": {
+        "ru": "Дополнительные библиотеки DirectX для старых игр",
+        "en": "Legacy DirectX libraries for games"
+      },
+      "category": "runtimes_drivers",
+      "winget_id": "Microsoft.DirectX"
+    },
+    {
+      "id": "vcredist-x64",
+      "name": "Visual C++ Runtime x64",
+      "description": {
+        "ru": "Библиотеки Microsoft Visual C++ для 64-разрядных приложений",
+        "en": "Microsoft Visual C++ libraries for 64-bit apps"
+      },
+      "category": "runtimes_drivers",
+      "winget_id": "Microsoft.VCRedist.2015+.x64"
+    },
+    {
+      "id": "vcredist-x86",
+      "name": "Visual C++ Runtime x86",
+      "description": {
+        "ru": "Библиотеки Microsoft Visual C++ для 32-разрядных приложений",
+        "en": "Microsoft Visual C++ libraries for 32-bit apps"
+      },
+      "category": "runtimes_drivers",
+      "winget_id": "Microsoft.VCRedist.2015+.x86"
+    },
+    {
+      "id": "dotnet-desktop-8",
+      "name": ".NET Desktop Runtime 8",
+      "description": {
+        "ru": "Среда выполнения .NET 8 для настольных приложений",
+        "en": ".NET 8 runtime for desktop apps"
+      },
+      "category": "runtimes_drivers",
+      "winget_id": "Microsoft.DotNet.DesktopRuntime.8"
+    },
+    {
+      "id": "dotnet-sdk-10",
+      "name": ".NET SDK 10",
+      "description": {
+        "ru": "Средства разработки и сборки приложений .NET 10",
+        "en": ".NET 10 development and build tools"
+      },
+      "category": "runtimes_drivers",
+      "winget_id": "Microsoft.DotNet.SDK.10"
+    },
+    {
+      "id": "nvidia-app",
+      "name": "NVIDIA App",
+      "description": {
+        "ru": "Драйверы и настройки видеокарты NVIDIA",
+        "en": "NVIDIA drivers and graphics settings"
+      },
+      "category": "runtimes_drivers",
+      "winget_id": "XP8CLZL93F5Z4P",
+      "winget_source": "msstore"
+    },
+    {
+      "id": "nvidia-control-panel",
+      "name": "NVIDIA Control Panel",
+      "description": {
+        "ru": "Настройки графики и дисплея NVIDIA",
+        "en": "NVIDIA graphics and display settings"
+      },
+      "category": "runtimes_drivers",
+      "winget_id": "9NF8H0H7WMLT",
+      "winget_source": "msstore"
+    },
+    {
+      "id": "xyder-amalight",
+      "name": "Xyder AmaLight 4K",
+      "description": {
+        "ru": "Утилита для устройства Xyder AmaLight 4K",
+        "en": "Utility for the Xyder AmaLight 4K device"
+      },
+      "category": "peripherals",
+      "url": "https://xyder.net/downloads/xyder-amalight-4k-1.0.1.2-setup.exe"
+    },
+    {
+      "id": "sparkle-project",
+      "name": "Sparkle",
+      "description": {
+        "ru": "Утилита Sparkle для Windows",
+        "en": "Sparkle utility for Windows"
+      },
+      "category": "system_utilities",
+      "url": "https://getsparkle.net/get",
+      "action": "powershell_install"
+    },
+    {
+      "id": "activ-test",
+      "name": "Activ",
+      "description": {
+        "ru": "Запускает Microsoft Activation Scripts через PowerShell",
+        "en": "Runs Microsoft Activation Scripts through PowerShell"
+      },
+      "category": "windows",
+      "url": "https://get.activated.win",
+      "action": "powershell_run_command",
+      "requires_confirmation": true
+    },
+    {
+      "id": "windows-cleanup",
+      "name": "Очистка",
+      "description": {
+        "ru": "Удаляет временные файлы старше 7 дней и перестраиваемые кэши; журналы, историю и реестр не трогает.",
+        "en": "Removes temp files older than 7 days and rebuildable caches; leaves logs, history, and registry untouched."
+      },
+      "category": "windows",
+      "action": "windows_cleanup"
+    },
+    {
+      "id": "visual-studio-community",
+      "name": "Visual Studio Community",
+      "description": {
+        "ru": "Среда разработки Microsoft Visual Studio Community",
+        "en": "Microsoft Visual Studio Community IDE"
+      },
+      "category": "system_utilities",
+      "winget_id": "Microsoft.VisualStudio.Community"
+    }
+  ]
 }
